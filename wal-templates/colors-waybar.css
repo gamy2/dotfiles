@@ -1,0 +1,7 @@
+@define-color background rgba({background.rgb}, 0.4);
+@define-color foreground rgba({foreground.rgb}, 0.4);
+@define-color color0 rgba({color0.rgb}, 0.4);
+@define-color color1 rgba({color1.rgb}, 0.4);
+@define-color color2 rgba({color2.rgb}, 0.4);
+@define-color color3 rgba({color3.rgb}, 0.4);
+@define-color color4 rgba({color4.rgb}, 0.4);
